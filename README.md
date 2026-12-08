@@ -6,6 +6,9 @@ The answer comes back with a timestamp and a keyframe, so a student can jump str
 
 *Sabaq* means "lesson" in Kazakh.
 
+![Keyframes found in the LLM lesson](results/llm_lesson_keyframes.jpg)
+*The detector split a 77 s lesson into 7 parts and picked one readable keyframe per part.*
+
 ```
 video ──► frames @5 fps ──► scene change detection ──► segments + keyframes
                                    │                          │
