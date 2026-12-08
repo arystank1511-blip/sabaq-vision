@@ -1,0 +1,44 @@
+{
+ "params": {
+  "window": 0.6,
+  "threshold": 0.03,
+  "min_gap": 3.0,
+  "dip_ratio": 0.7
+ },
+ "tolerance_s": 1.0,
+ "results": {
+  "vibe_lesson": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "mean_abs_error_s": 0.37,
+   "missed": [],
+   "extra": []
+  },
+  "llm_lesson": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "mean_abs_error_s": 0.32,
+   "missed": [],
+   "extra": []
+  },
+  "dev_lesson": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "mean_abs_error_s": 0.43,
+   "missed": [],
+   "extra": []
+  }
+ }
+}
